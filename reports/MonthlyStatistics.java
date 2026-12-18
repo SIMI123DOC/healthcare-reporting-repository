@@ -13,3 +13,5 @@ public final class MonthlyStatistics {
         return admissions - discharges;
     }
 }
+
+// Reporting calculations are kept independent of presentation formatting.

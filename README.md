@@ -9,3 +9,6 @@ Sample repository for a healthcare analytics team. The project demonstrates a mo
 - `docs/` — workflow and conflict-resolution documentation.
 
 This is an educational sample. It does not contain real patient data and is not a clinical system.
+
+## Development workflow
+Feature work is developed on short-lived feature branches, reviewed, tested, and integrated into `develop` before a controlled release to `main`.

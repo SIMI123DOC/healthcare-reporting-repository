@@ -7,6 +7,7 @@ import java.util.stream.Collectors;
 public class MonthlyDischargeReport {
     public String generate(List<DischargeSummary> summaries) {
         if (summaries == null || summaries.isEmpty()) return "No discharge data available.";
+        // Keep report rows in the supplied month order.
         return summaries.stream()
                 .map(DischargeSummary::toReportLine)
                 .collect(Collectors.joining(System.lineSeparator()));

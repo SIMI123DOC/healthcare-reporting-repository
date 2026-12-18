@@ -9,3 +9,6 @@
 | Net patient change | 120 admissions, 110 discharges | 10 |
 
 These are test-design cases for the sample; they are not a claim that an automated test suite has been run.
+
+| Report generation | Two monthly summaries | Output contains one line per month in input order |
+| Empty report | Empty list | `No discharge data available.` |
